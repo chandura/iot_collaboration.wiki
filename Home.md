@@ -8,6 +8,7 @@ Components:
     * ATMega328 - [Pinout](http://www.keywild.com/arduino/gallery/Nano_PinOut.png)
 * TMP36 - Temperature sensor- [example](https://www.amazon.co.uk/SparkFun-TMP36-Temperature-Sensor/dp/B007XEYCB4/ref=sr_1_1?ie=UTF8&qid=1465160256&sr=8-1&keywords=tmp36+temperature+sensor)
     * TMP36 - [Datasheet](https://drive.google.com/drive/u/1/folders/0B-3OKYYifXKmfks0Y1djQW9IbDVOYW5xeXdnVFBkU0d6Z3RNSFQ5LTBURWs5ZkVDYXRBMWs)
+* [Photo Cell - LDR-VT90N2](https://drive.google.com/drive/u/1/folders/0B-3OKYYifXKmfks0Y1djQW9IbDVOYW5xeXdnVFBkU0d6Z3RNSFQ5LTBURWs5ZkVDYXRBMWs)
 
 Software
 
